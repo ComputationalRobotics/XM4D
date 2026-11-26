@@ -45,7 +45,12 @@ assets/
                        Passport), without its titles, labels and logos: main.js draws those as SVG over it from
     promo-text.json    (per item: text runs, font, box; per frame: x, y, opacity, scale, in the 1920x1080 design
                        space), so the text is as sharp as the page's. The <video> lists the three with media
-                       conditions, so a screen loads only the sharpest one it can use
+                       conditions, so a screen loads only the sharpest one it can use. 2026-11-26 (?v=13): frames
+                       720-863, the hand-object segment, replaced by a two-page gallery of 30 hand-object clips (15 per
+                       page, hard cut at 792 as before); the masters re-encoded two-pass at 1.1x their old video
+                       bitrate, frames outside the segment otherwise unchanged, the music copied; its 8 text items in
+                       promo-text.json replaced by 32; its HOT3D (CC BY-SA 4.0) and EgoDex (CC BY-NC-ND 4.0) clips are
+                       credited in the page footer
     promo-720-text.mp4 the 720p cut with its text baked in: the fallback if promo-text.json cannot be read
     runs/         the Gallery's clips (Videos, above the 3D viewer): per run, one input camera's render, 3D tracks, and
                   graph cells, cut from its showcase video (visualize_showcase_grid.py in the research code) by
